@@ -1,0 +1,21 @@
+website/docs/developer-guide/model-provider-plugin.md
+  s_6b69c62d97badf::t_cf98f0fddcb558 311,343
+website/i18n/zh-Hans/docusaurus-plugin-content-docs/current/developer-guide/model-provider-plugin.md
+  s_6b69c62d97badf::t_ab814fb2255f2c 214,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c3b9a046ce0ab9fe32842ef0b23e2d2fae56b6f6",
+  "prompts": {},
+  "sessions": {
+    "s_6b69c62d97badf": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-ffa3ce7d2c48bb981c3c91618a7fc5a514855426ffb91ddafc0cf87636a4a45f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
