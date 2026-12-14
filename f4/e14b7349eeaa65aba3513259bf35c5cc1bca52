@@ -1,0 +1,21 @@
+apps/docs/content/en/developer-guide/model-provider-plugin.md
+  s_6b69c62d97badf::t_cf98f0fddcb558 312,346
+apps/docs/content/zh-Hans/developer-guide/model-provider-plugin.md
+  s_6b69c62d97badf::t_ab814fb2255f2c 214,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f4e14b7349eeaa65aba3513259bf35c5cc1bca52",
+  "prompts": {},
+  "sessions": {
+    "s_6b69c62d97badf": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-ffa3ce7d2c48bb981c3c91618a7fc5a514855426ffb91ddafc0cf87636a4a45f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
