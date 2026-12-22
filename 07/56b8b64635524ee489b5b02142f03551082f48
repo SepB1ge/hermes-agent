@@ -1,0 +1,29 @@
+agent/reasoning_carriers.py
+  s_b98142bcfa05fb::t_3bde6289eb7740 105-106,109,112-117
+tests/agent/test_endpoint_profile_seams.py
+  s_eb9555b252d537::t_142b4f4bae780a 133-134,136-139,149,155,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0756b8b64635524ee489b5b02142f03551082f48",
+  "prompts": {},
+  "sessions": {
+    "s_b98142bcfa05fb": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-e1ae3e98f233e4aff83debd0c6175afbd7a03df8866592c574e41ef1e481be52",
+        "model": "claude-opus-5.5"
+      },
+      "human_author": "Sebastian Bunge <sebastian.bunge@telekom.de>"
+    },
+    "s_eb9555b252d537": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-e51e4766cd46133e00ac92f720bbdf0f4762ea3a4c41184e969cdfb86f9d50e6",
+        "model": "claude-opus-5.6"
+      },
+      "human_author": "Sebastian Bunge <sebastian.bunge@telekom.de>"
+    }
+  }
+}
