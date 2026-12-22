@@ -1,0 +1,31 @@
+agent/reasoning_carriers.py
+  s_a35ed47c06d683::t_36ea5926128399 103-117
+agent/turn_recovery.py
+  s_a35ed47c06d683::t_590c99b4dcc4a1 450-453
+tests/agent/test_endpoint_profile_seams.py
+  s_eb9555b252d537::t_6e71296c2ac21d 131-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "526b5f3015342867d0ee8f3d3598079cdb04c0b1",
+  "prompts": {},
+  "sessions": {
+    "s_a35ed47c06d683": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-f9209e907936045e9b1b3739e046ff86cc377302bbff24d3cf23c2194a76342c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Sebastian Bunge <sebastian.bunge@telekom.de>"
+    },
+    "s_eb9555b252d537": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-e51e4766cd46133e00ac92f720bbdf0f4762ea3a4c41184e969cdfb86f9d50e6",
+        "model": "claude-opus-5.6"
+      },
+      "human_author": "Sebastian Bunge <sebastian.bunge@telekom.de>"
+    }
+  }
+}
