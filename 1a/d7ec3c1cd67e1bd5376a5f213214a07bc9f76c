@@ -1,0 +1,23 @@
+hermes_cli/models.py
+  s_0ee925e55586e3::t_39c8ed14104f92 1639-1640,1653,1656
+  s_0ee925e55586e3::t_5c6b1896fe461c 1647-1649
+tests/hermes_cli/test_models_claimed_host_route.py
+  s_0ee925e55586e3::t_bf8965db04d7eb 106-108,110-118,120-121
+  s_0ee925e55586e3::t_e8bbab6b391a6d 109,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1ad7ec3c1cd67e1bd5376a5f213214a07bc9f76c",
+  "prompts": {},
+  "sessions": {
+    "s_0ee925e55586e3": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-5c2bd8de7586f3ab8a330df4596d671771f71b3360e783158b5b722bd12ac897",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "BlueberryDuck <seppel@magenta.de>"
+    }
+  }
+}
